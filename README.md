@@ -11,15 +11,14 @@ New modules and features will be added over time.
 ```text
 Modules-Lua-Luau/
 │
-├── Modules/
-│   ├── TrySystem/
-│   ├── Async/
-│   ├── Utilities/
+├ Modules/
+│  └── ...TrySystem/
+|  └── ...
+|  └── ...
+│ Async/
+│ Utilities/
 │   └── ...
-│
-│
-│  
-│
+
 └── README.md
 ```
 
