@@ -31,7 +31,7 @@ Each module is designed to serve a specific purpose and can be used independentl
 | Module | Description | Status |
 |---|---|---|
 | TrySystem | Structured error handling | Available |
-| Async | Asynchronous execution utilities | Planned |
+| Async | Asynchronous execution utilities | Available |
 | Utilities | General-purpose helper functions | Planned |
 
 More modules will be added in future updates.
